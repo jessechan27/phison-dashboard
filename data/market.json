@@ -1,7 +1,7 @@
 {
   "symbol": "8299",
   "source": "TPEX dailyQuotes / 三大法人 / 融資融券 / 借券賣出; TDCC 集保戶股權分散表",
-  "fetched_at": "2026-12-31T04:35:47+08:00",
+  "fetched_at": "2027-01-01T00:43:17+08:00",
   "history": [
     {
       "date": "2026-06-10",
@@ -2210,6 +2210,22 @@
       "short_change": 37.0,
       "sbl_balance": 21043.22,
       "sbl_change": 42.0
+    },
+    {
+      "date": "2026-12-31",
+      "close": 1845.0,
+      "volume_lots": 8304.65,
+      "foreign_net": -308.37,
+      "trust_net": 3206.23,
+      "dealer_net": -135.71,
+      "inst_net": 2762.15,
+      "margin_balance": 6703.0,
+      "margin_change": -43.0,
+      "margin_usage": 12.1,
+      "short_balance": 1428.0,
+      "short_change": 1036.0,
+      "sbl_balance": 21219.22,
+      "sbl_change": 176.0
     }
   ],
   "holders": [
